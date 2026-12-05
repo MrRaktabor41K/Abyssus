@@ -2,18 +2,14 @@
 .gradle/
 build/
 
-# Minecraft
+# Minecraft runs
 run/
 runs/
 
-# IDE
-.idea/
+# Generated IDE launch configurations
 .vscode/
-*.iml
-
-# System
-.DS_Store
-Thumbs.db
+.idea/
+*.launch
 
 # Java
 *.class
