@@ -1,0 +1,31 @@
+[04Dec2026 22:07:21.236] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, /home/raktabor/.minecraft/assets, --gameDir, ., --mod, abyssus, --all, --output, /home/raktabor/code/Abyssus/mod/src/generated/resources, --existing, /home/raktabor/code/Abyssus/mod/src/main/resources]
+[04Dec2026 22:07:21.240] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation OpenJDK 64-Bit Server VM 21.0.12.1+1-nixos
+[04Dec2026 22:07:21.240] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.12.1 by N/A; OS Linux arch amd64 version 6.18.60
+[04Dec2026 22:07:21.423] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
+[04Dec2026 22:07:21.606] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///home/raktabor/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
+[04Dec2026 22:07:23.830] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[04Dec2026 22:07:24.861] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, /home/raktabor/.minecraft/assets, --assetIndex, 17, --mod, abyssus, --all, --output, /home/raktabor/code/Abyssus/mod/src/generated/resources, --existing, /home/raktabor/code/Abyssus/mod/src/main/resources]
+[04Dec2026 22:07:33.430] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 52.1.20, for MC 1.21.1 with MCP 20240808.132146
+[04Dec2026 22:07:33.431] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v52.1.20 Initialized
+[04Dec2026 22:07:33.477] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
+[04Dec2026 22:07:33.820] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [abyssus]
+[04Dec2026 22:07:33.939] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/raktabor/code/Abyssus/mod/build/minecraftforge/forgegradle/mavenizer/output/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-parchment-2024.11.17-1.21.1.jar%230!/assets/.mcassetsroot' uses unexpected schema
+[04Dec2026 22:07:33.940] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/raktabor/code/Abyssus/mod/build/minecraftforge/forgegradle/mavenizer/output/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-parchment-2024.11.17-1.21.1.jar%230!/data/.mcassetsroot' uses unexpected schema
+[04Dec2026 22:07:34.152] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[04Dec2026 22:07:34.598] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 445 ms
+[04Dec2026 22:07:34.599] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[04Dec2026 22:07:34.628] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 28 ms
+[04Dec2026 22:07:34.628] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Particle Descriptions
+[04Dec2026 22:07:34.634] [main/INFO] [net.minecraft.data.DataGenerator/]: Particle Descriptions finished after 5 ms
+[04Dec2026 22:07:34.634] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: abyssus
+[04Dec2026 22:07:34.819] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: abyssus finished after 184 ms
+[04Dec2026 22:07:34.820] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: abyssus
+[04Dec2026 22:07:34.837] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: abyssus finished after 16 ms
+[04Dec2026 22:07:34.837] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[04Dec2026 22:07:34.881] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 43 ms
+[04Dec2026 22:07:34.881] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id abyssus
+[04Dec2026 22:07:34.890] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id abyssus finished after 8 ms
+[04Dec2026 22:07:34.891] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id abyssus
+[04Dec2026 22:07:34.894] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id abyssus finished after 3 ms
+[04Dec2026 22:07:34.894] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 742 ms
+[04Dec2026 22:07:34.899] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 84, old count: 84, new count: 85, removed stale: 0, written: 0

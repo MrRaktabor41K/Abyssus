@@ -1,0 +1,5 @@
+// 1.21.1	2026-12-02T22:51:44.620043802	Tags for minecraft:block mod id abyssus
+88092dcc0b0721dd11c672f5e46671e2cdd4f462 data/abyssus/tags/block/incorrect_for_dreadmetal_tool.json
+a249c46329a41538f49a564e1f14338aaf1be5a0 data/abyssus/tags/block/needs_dreadmetal_tool.json
+c7536777c09ec33f90c5365f9f1e37ccb95e574c data/minecraft/tags/block/mineable/pickaxe.json
+c7536777c09ec33f90c5365f9f1e37ccb95e574c data/minecraft/tags/block/needs_diamond_tool.json

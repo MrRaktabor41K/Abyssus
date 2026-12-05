@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dreadmetal_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "abyssus:dreadmetal_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "abyssus:dreadmetal_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dreadmetal_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "abyssus:dreadmetal_block"
+    ]
+  }
+}

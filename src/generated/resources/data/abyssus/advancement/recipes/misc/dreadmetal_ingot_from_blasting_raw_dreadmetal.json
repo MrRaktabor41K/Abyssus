@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_dreadmetal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "abyssus:raw_dreadmetal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "abyssus:dreadmetal_ingot_from_blasting_raw_dreadmetal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_dreadmetal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "abyssus:dreadmetal_ingot_from_blasting_raw_dreadmetal"
+    ]
+  }
+}

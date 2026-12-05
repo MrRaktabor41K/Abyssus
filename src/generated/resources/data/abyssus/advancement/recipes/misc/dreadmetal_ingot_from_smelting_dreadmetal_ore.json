@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dreadmetal_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "abyssus:dreadmetal_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "abyssus:dreadmetal_ingot_from_smelting_dreadmetal_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dreadmetal_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "abyssus:dreadmetal_ingot_from_smelting_dreadmetal_ore"
+    ]
+  }
+}

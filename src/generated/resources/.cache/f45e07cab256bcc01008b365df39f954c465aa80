@@ -1,0 +1,10 @@
+// 1.21.1	2026-12-04T16:06:23.458843804	Tags for minecraft:item mod id abyssus
+baed57719e7289a18685a0a7fef2183f7ddebaf6 data/minecraft/tags/item/axes.json
+693051b293f96f066f8fbb5c0b523d6cc8a8aa0e data/minecraft/tags/item/chest_armor.json
+1c50657917922233894cffbc695345b7a2ea06e8 data/minecraft/tags/item/foot_armor.json
+e5a4b3972faf80f5dedc1235b82947b831f09710 data/minecraft/tags/item/head_armor.json
+8097bd36b64351ee3c1e1390d7a90e8ad8eb8a8d data/minecraft/tags/item/hoes.json
+a551ac73aae7b7b1dd2bd9462623e2ac0c1db892 data/minecraft/tags/item/leg_armor.json
+13dd57a443c3b8104c6f8a43bc8a850e028ba0d1 data/minecraft/tags/item/pickaxes.json
+b24e0eb18e6229ad71bf472e54fae47cc5711dd1 data/minecraft/tags/item/shovels.json
+c4fffc1520637484749b4c54d752b03c66852248 data/minecraft/tags/item/swords.json

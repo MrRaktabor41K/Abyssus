@@ -1,0 +1,30 @@
+
+
+modLoader="javafml"
+loaderVersion="[0,)"
+license="All Rights Reserved"
+[[mods]]
+modId="abyssus"
+version="1.0.0"
+displayName="Abyssus"
+authors="Raktabor" 
+
+
+
+
+description='''Example mod description.
+Newline characters can be used like this, and rendered on the mods screen properly.'''
+
+[[dependencies.abyssus]] 
+    modId="forge"
+    mandatory=true
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.abyssus]] 
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22,)"
+    ordering="NONE"
+    side="BOTH"

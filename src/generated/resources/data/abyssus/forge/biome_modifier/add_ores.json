@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "abyssus:shard_ore",
+    "abyssus:deepslate_shard_ore",
+    "abyssus:dreadmetal_ore",
+    "abyssus:deepslate_dreadmetal_ore"
+  ],
+  "step": "underground_ores"
+}

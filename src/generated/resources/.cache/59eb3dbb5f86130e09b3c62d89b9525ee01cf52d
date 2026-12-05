@@ -1,0 +1,7 @@
+// 1.21.1	2026-12-02T22:51:44.616934864	Loot Tables
+009a682d012140d2ed05d43b16db29100d2686e0 data/abyssus/loot_table/blocks/deepslate_dreadmetal_ore.json
+bc0e981541f60f10aee8e487e49bdb9111bbbfd3 data/abyssus/loot_table/blocks/deepslate_shard_ore.json
+11b9b98ab8d90689459c549776e5af3da911bd64 data/abyssus/loot_table/blocks/dreadmetal_block.json
+08c3f3530d23caece4747043c6ffc68d560188fd data/abyssus/loot_table/blocks/dreadmetal_ore.json
+8b0d8ffb625d47e8c352698dbb89bb92add38afc data/abyssus/loot_table/blocks/raw_dreadmetal_block.json
+22072c0a45bec2aea94241e2caf92bca7d7f704e data/abyssus/loot_table/blocks/shard_ore.json

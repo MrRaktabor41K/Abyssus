@@ -1,0 +1,29 @@
+{
+    "item.abyssus.dreadmetal_ingot": "Dreadmetal Ingot",
+    "item.abyssus.soul": "Soul",
+    "item.abyssus.core": "Core",
+    "item.abyssus.shard": "Shard",
+    "item.abyssus.flesh": "Flesh",
+    "item.abyssus.raw_dreadmetal": "Raw dreadmetal",
+
+    "creativetab.abyssus.items" : "Abyssus",
+
+    "block.abyssus.dreadmetal_ore" : "Dreadmetal Ore",
+    "block.abyssus.deepslate_dreadmetal_ore" : "Deepslate Dreadmetal Ore",
+    "block.abyssus.shard_ore" : "Shard Ore",
+    "block.abyssus.deepslate_shard_ore" : "Deepslate Shard Ore",
+    "block.abyssus.dreadmetal_block" : "Dreadmetal Block",
+    "block.abyssus.raw_dreadmetal_block" : "Raw Dreadmetal Block",
+
+    "item.abyssus.dreadmetal_sword" : "Dreadmetal Sword",
+    "item.abyssus.awakened_dreadmetal_sword" : "Awakened Dreadmetal Sword",
+    "item.abyssus.dreadmetal_pickaxe" : "Dreadmetal Pickaxe",
+    "item.abyssus.dreadmetal_shovel" : "Dreadmetal Shovel",
+    "item.abyssus.dreadmetal_axe" : "Dreadmetal Axe",
+    "item.abyssus.dreadmetal_hoe" : "Dreadmetal Hoe",
+
+    "item.abyssus.dreadmetal_helmet" : "Dreadmetal Helmet",
+    "item.abyssus.dreadmetal_chestplate" : "Dreadmetal Chestplate",
+    "item.abyssus.dreadmetal_leggings" : "Dreadmetal Leggings",
+    "item.abyssus.dreadmetal_boots" : "Dreadmetal Boots"
+}
